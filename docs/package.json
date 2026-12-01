@@ -50,7 +50,8 @@
     "serialize-javascript": "7.0.7",
     "svgo": "4.1.0",
     "tinypool": "2.2.0",
-    "uuid": "14.0.1"
+    "uuid": "14.0.1",
+    "websocket-driver": "0.8.3"
   },
   "resolutions": {
     "brace-expansion": "5.0.12",
@@ -61,7 +62,8 @@
     "serialize-javascript": "7.0.7",
     "svgo": "4.1.0",
     "tinypool": "2.2.0",
-    "uuid": "14.0.1"
+    "uuid": "14.0.1",
+    "websocket-driver": "0.8.3"
   },
   "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
 }
