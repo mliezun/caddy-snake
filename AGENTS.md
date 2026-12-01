@@ -44,6 +44,7 @@ Or run the checks individually:
    - Isolation changes: `./tests/integration.sh simple_isolation 3.13` (requires the host Docker socket)
    - `request_body` changes: `./tests/integration.sh simple_request_body 3.13`
    - `mount_prefix` changes: `./tests/integration.sh simple_mount_prefix 3.13`
+   - Forwarded headers or `trusted_proxies` changes: `./tests/integration.sh simple_forwarded 3.13`
    - `apps/` changes: `go test -race ./apps/...` and `./tests/integration.sh apps_e2e 3.13`
 7. **Embed-app** (optional, needs network): `cd cmd/embed-app && ./build.sh app.zip 3.13 && ./test_embed.sh embed-test`
 
@@ -210,7 +211,7 @@ Docker (CI parity, linux/amd64 container):
 ./tests/integration.sh <tool-name> <python-version>
 ```
 
-Tools: `django`, `django_channels`, `flask`, `fastapi`, `simple_autoreload`, `simple_async`, `simple_cache`, `simple_cluster_cache`, `simple_start_timeout`, `simple_isolation`, `simple_request_body`, `simple_mount_prefix`, `socketio`, `dynamic`, `apps_e2e`
+Tools: `django`, `django_channels`, `flask`, `fastapi`, `simple_autoreload`, `simple_async`, `simple_cache`, `simple_cluster_cache`, `simple_start_timeout`, `simple_isolation`, `simple_request_body`, `simple_mount_prefix`, `simple_forwarded`, `socketio`, `dynamic`, `apps_e2e`
 Python versions: `3.13`, `3.13-nogil`, `3.14`, `3.14-nogil`, `3.15`, `3.15-nogil`
 
 Local (faster feedback), shown for Flask; FastAPI is the same and also needs `psutil`:
